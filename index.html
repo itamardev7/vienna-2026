@@ -101,7 +101,7 @@ ol.ph li{margin:0 0 10px;break-inside:avoid}
 @media(prefers-reduced-motion:reduce){.snow circle{animation:none}}
 @media(max-width:600px){.it{grid-template-columns:4.1em minmax(0,1fr);gap:2px 12px}.it time{font-size:22px}.dhead{grid-template-columns:1fr}.dhead .wx{text-align:start}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-weight:600;flex:none}.wxrow,.wxh{grid-template-columns:4.6em minmax(0,1fr) 3.6em;gap:8px}.scale{margin:4px calc(4.6em + 8px) 0 calc(3.6em + 8px)}}
 .gmap{display:block;width:100%;height:min(75vh,640px);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
-.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 10px}.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--c);margin-inline-end:6px;vertical-align:-1px}.leaflet-popup-content{direction:rtl;text-align:right;font:14px/1.45 inherit}.leaflet-popup-content b{display:block;font-size:15px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 10px}.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--c);margin-inline-end:6px;vertical-align:-1px}.leaflet-popup-content{direction:rtl;text-align:right;font:14px/1.45 inherit}.leaflet-tooltip.lbl{background:rgba(255,255,255,.9);color:#111;border:0;box-shadow:0 0 2px rgba(0,0,0,.3);padding:1px 5px;font-size:12px;font-weight:600}.lbl::before{display:none}[data-z=top] .lbl:not(.p1){display:none}.leaflet-popup-content b{display:block;font-size:15px}
 </style>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
@@ -205,7 +205,7 @@ ol.ph li{margin:0 0 10px;break-inside:avoid}
     <h2>המפה</h2>
     <p class="lead">כל המקומות על מפה אחת, בצבע לפי עדיפות: לוגיסטיקה, חובה, שווה אם קרובים וגיבוי. לחיצה על פין מציגה את היום והתמצית.</p>
     <p class="legend"><span style="--c:#d7263d">חובה</span><span style="--c:#f08a24">שווה אם קרובים</span><span style="--c:#3a86ff">גיבוי</span><span style="--c:#6b7280">לוגיסטיקה</span></p>
-    <div id="lmap" class="gmap" role="region" aria-label="מפת המקומות בווינה"></div>
+    <div id="lmap" dir="ltr" class="gmap" role="region" aria-label="מפת המקומות בווינה"></div>
     <p><a href="https://www.google.com/maps/d/viewer?mid=1V3JDBz-Bll5z6CmyVhvaVspkHAqhrRA">פתיחת המפה ב-Google My Maps</a></p>
   </section>
 
@@ -361,9 +361,12 @@ if(window.L){
   [...PINS].sort((x,y)=>y.p-x.p).forEach(p=>{const k=p.ll.join();const i=seen[k]=(seen[k]||0)+1;const ll=[p.ll[0],p.ll[1]+(i-1)*0.00025];
     const q=encodeURIComponent(p.a+', Vienna, Austria');
     L.circleMarker(ll,{radius:p.p==1?8:6,color:'#fff',weight:1.5,fillColor:C[p.p],fillOpacity:.95}).addTo(m)
+     .bindTooltip('<span dir="auto">'+esc(p.n.length>30?p.n.slice(0,29)+'…':p.n)+'</span>',{permanent:true,direction:'right',offset:[7,0],className:'lbl p'+p.p})
      .bindPopup(`<b>${esc(p.n)}</b>${esc(p.d)} · ${esc(p.ty)}<br>${esc(p.s)}<br><a href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">ניווט</a>`);
     if(p.ll[1]<16.5)b.push(ll);});
   m.fitBounds(b,{padding:[20,20]});
+  // all labels from zoom 14; below that only must-do places, to limit overlap
+  const z=()=>m.getContainer().dataset.z=m.getZoom()>=14?'all':'top';m.on('zoomend',z);z();
 }else document.getElementById('lmap').textContent='המפה לא נטענה.';
 }</script>
 </body>
