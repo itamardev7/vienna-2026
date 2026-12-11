@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>וינה דצמבר 2026</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700;900&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday travel, warm and romantic, calm detail
+   IDEA a Viennese Advent calendar: seven doors, one per day, opening onto that day's timetable
+   PICTURE Vienna at dusk (Stephansdom, Riesenrad, Karlskirche, Rathaus, market lights, light snow) above the day doors
+   COLOUR Punsch burgundy band, white page (night: deep wine-black), warm light as the one accent, category tints
+   TYPE Frank Ruhl Libre for titles and hanging times + Assistant for text
+   LAYOUT band with title and skyline, doors row, the chosen day as a list with large hanging times; sections below; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140a0e);--ink:light-dark(#22121a,#f5ecef);--mute:light-dark(#6b5a61,#b9a7ae);--line:light-dark(#eadfe3,#3a2830);--card:light-dark(#fbf6f7,#1e1117);--band:#5e0f22;--band2:#33070f;--glow:#ffd27a;--food:light-dark(#a4480b,#f4a55e);--market:light-dark(#b0123a,#ff7d97);--culture:light-dark(#2b56a3,#93b3ff);--photo:light-dark(#6a3aa8,#c5a3ff);--shop:light-dark(#0b6e66,#5fd3c6);--move:light-dark(#5c5660,#b8b0bb)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Assistant,"Noto Sans Hebrew",Arial,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:"Frank Ruhl Libre","Noto Serif Hebrew",Georgia,serif;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,16px)}
+.top{background:linear-gradient(180deg,var(--band2),var(--band) 70%);color:#fff;position:relative}
+.top .wrap{padding-top:clamp(24px,4vw,48px);position:relative;z-index:2}
+.top h1{font-size:clamp(36px,6vw,58px);font-weight:900}
+.top p{margin:8px 0 0;max-width:46em;color:#f3d9df;font-size:18px}
+.sky{display:block;width:100%;height:clamp(150px,22vw,230px);margin-top:-6px}
+.doors{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(5vw,16px) 22px;margin-top:-34px;position:relative;z-index:3;max-width:1240px;margin-inline:auto}
+.door{flex:1 0 92px;scroll-snap-align:start;border:1px solid #ffffff33;background:#3b0814;color:#fff;border-radius:12px;padding:10px 8px 9px;text-align:center;cursor:pointer;font:inherit;min-height:44px}
+.door b{display:block;font-family:"Frank Ruhl Libre",serif;font-size:28px;line-height:1}
+.door small{display:block;font-size:13px;color:#f1cdd6}
+.door .t{font-size:14px;margin-top:4px;white-space:nowrap}
+.door .r{font-size:13px;color:#ffe3a8;white-space:nowrap}
+.door[aria-pressed=true]{background:#fff;color:#3b0814;border-color:#fff;box-shadow:0 0 0 3px var(--glow)}
+.door[aria-pressed=true] small{color:#7a3a4a}
+.door[aria-pressed=true] .r{color:#8a5a00}
+.door:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(--glow);outline-offset:2px}
+.day{padding-block:28px 8px}
+.dhead{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;border-bottom:3px solid var(--ink);padding-bottom:14px}
+.dhead h2{font-size:clamp(30px,4.4vw,46px)}
+.dhead .k{color:var(--mute);font-size:16px;margin-bottom:4px}
+.dhead .wx{text-align:start;font-size:15px;color:var(--mute);white-space:nowrap}
+.dhead .wx strong{display:block;font-family:"Frank Ruhl Libre",serif;font-size:30px;color:var(--ink);line-height:1}
+.how{margin:12px 0 0;color:var(--mute)}
+.list{list-style:none;margin:6px 0 0;padding:0}
+.it{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:4px 18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.it time{font-family:"Frank Ruhl Libre",serif;font-weight:700;font-size:28px;line-height:1.05;white-space:nowrap;direction:ltr;text-align:right}
+.it h3{font-family:Assistant,sans-serif;font-size:19px;font-weight:700;letter-spacing:0;line-height:1.3;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center}
+.it p{margin:4px 0 0;max-width:68ch}
+.chip{font-size:13px;font-weight:600;border-radius:99px;padding:1px 9px;border:1px solid currentColor;white-space:nowrap}
+.c-food{color:var(--food)}.c-market{color:var(--market)}.c-culture{color:var(--culture)}.c-photo{color:var(--photo)}.c-shop{color:var(--shop)}.c-move{color:var(--move)}.c-rest{color:var(--shop)}.c-fun{color:var(--photo)}.c-bar{color:var(--food)}
+.it.rest{background:var(--card);border-radius:12px;border-bottom:0;margin-block:6px;padding-inline:12px}.it.rest time{font-size:22px;color:var(--mute)}
+.it time.loose{font-family:Assistant,sans-serif;font-size:17px;font-weight:700;color:var(--mute);direction:rtl;padding-top:3px}
+.map{display:inline-flex;align-items:center;min-height:36px;margin-top:6px;font-size:15px;font-weight:600;text-decoration:none;border:1px solid var(--line);border-radius:8px;padding:4px 12px;background:var(--card)}
+.map:hover{border-color:var(--ink)}
+.rain{margin:18px 0 0;padding:14px 16px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.nav{position:relative;z-index:5;background:var(--bg);border-block:1px solid var(--line);margin-top:28px}
+.nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
+.nav a{flex:none;text-decoration:none;font-size:15px;font-weight:600;padding:8px 12px;border-radius:8px;white-space:nowrap}
+.nav a:hover{background:var(--card)}
+@media(min-width:900px){.nav{position:sticky;top:0}}
+section.s{padding-block:clamp(28px,4vw,52px);border-bottom:1px solid var(--line)}
+section.s h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:6px}
+.lead{color:var(--mute);margin:0 0 18px;max-width:70ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px 28px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.box h3{font-size:24px;margin-bottom:8px}
+.box ul{margin:0;padding-inline-start:18px}
+.box li{margin:6px 0}
+.chk{list-style:none;margin:0;padding:0}
+.chk li{border-bottom:1px solid var(--line)}
+.chk label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;padding:10px 0;cursor:pointer}
+.chk input{width:22px;height:22px;margin:3px 0 0;accent-color:var(--band)}
+.chk input:checked+span{color:var(--mute);text-decoration:line-through}
+.wxrow{display:grid;grid-template-columns:5.5em minmax(0,1fr) 4.2em;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.wxrow .d{font-weight:700;white-space:nowrap}
+.track{position:relative;height:26px;background:var(--card);border-radius:6px;border:1px solid var(--line)}
+.zero{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--mute)}
+.rng{position:absolute;top:4px;bottom:4px;border-radius:4px;background:linear-gradient(90deg,#5b8dd9,#e0a33a)}
+.rng span{position:absolute;top:-1px;font-size:13px;font-weight:700;white-space:nowrap;direction:ltr}
+.pp{font-size:14px;white-space:nowrap;text-align:left;direction:ltr}
+.scale{display:flex;justify-content:space-between;direction:ltr;font-size:13px;color:var(--mute);margin:4px calc(5.5em + 12px) 0 calc(4.2em + 12px)}
+.wxh{display:grid;grid-template-columns:5.5em minmax(0,1fr) 4.2em;gap:12px;font-size:14px;color:var(--mute);font-weight:600;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.wxh span:last-child{text-align:left}
+.box .chk{padding:0}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:15px;color:var(--mute);font-weight:600}
+.scroll{overflow-x:auto}
+ol.ph{margin:0;padding-inline-start:22px;columns:2 300px;column-gap:28px}
+ol.ph li{margin:0 0 10px;break-inside:avoid}
+.src{font-size:15px;color:var(--mute)}
+.src a{color:var(--ink)}
+.nowrap{white-space:nowrap}
+@keyframes fall{to{transform:translateY(240px)}}
+.snow circle{animation:fall linear infinite}
+@media(prefers-reduced-motion:reduce){.snow circle{animation:none}}
+@media(max-width:600px){.it{grid-template-columns:4.1em minmax(0,1fr);gap:2px 12px}.it time{font-size:22px}.dhead{grid-template-columns:1fr}.dhead .wx{text-align:start}table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--mute);font-weight:600;flex:none}.wxrow,.wxh{grid-template-columns:4.6em minmax(0,1fr) 3.6em;gap:8px}.scale{margin:4px calc(4.6em + 8px) 0 calc(3.6em + 8px)}}
+.gmap{display:block;width:100%;height:min(75vh,640px);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 10px}.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--c);margin-inline-end:6px;vertical-align:-1px}.leaflet-popup-content{direction:rtl;text-align:right;font:14px/1.45 inherit}.leaflet-popup-content b{display:block;font-size:15px}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" integrity="sha384-c6Rcwz4e4CITMbu/NBmnNS8yN2sC3cUElMEMfP3vqqKFp7GOYaaBBCqmaWBjmkjb" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>וינה, <span dir="ltr">15–21</span> בדצמבר</h1>
+    <p>שבעה ימים, כל יום באזור אחד. שעה מדויקת מופיעה רק במה שמזמינים מראש. כל השאר בלי שעון: יושבים כמה שבא, וממשיכים כשמתחשק.</p>
+  </div>
+  <svg class="sky" id="sky" viewBox="0 0 1200 230" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+</header>
+<nav class="doors" id="doors" aria-label="בחירת יום"></nav>
+
+<main>
+  <div class="wrap day" id="plan"></div>
+
+  <nav class="nav" aria-label="ניווט בעמוד"><div class="wrap">
+    <a href="#book">להזמין עכשיו</a><a href="#weather">מזג אוויר</a><a href="#food">אוכל</a><a href="#markets">שווקים</a><a href="#shop">קניות</a><a href="#photos">צילומים</a><a href="#apps">אפליקציות</a><a href="#pack">ציוד</a><a href="#entry">כניסה לאירופה</a><a href="#map">מפה</a>
+  </div></nav>
+
+  <section class="s wrap" id="book">
+    <h2>להזמין עכשיו</h2>
+    <p class="lead">לפי דחיפות. הסימונים נשמרים בדפדפן שלך בלבד.</p>
+    <ul class="chk" id="bookList"></ul>
+  </section>
+
+  <section class="s wrap" id="weather">
+    <h2>קר ויבש יחסית, עם סיכוי לשלג</h2>
+    <p class="lead">תחזית אנסמבל מ-5.12: ממוצע החציונים של ECMWF (51 תרחישים, עד 19.12) ושל GFS (31 תרחישים, עד 21.12). שני המודלים מסכימים שיהיה קר. הסיכוי למשקעים הוא 16%–31% ביום, והפיזור בין התרחישים רחב (‎-3° עד 7° ביום), כך שתחזית אמינה ליום מסוים תהיה רק בסביבות 10–11.12. זריחה 07:38, שקיעה 16:01.</p>
+    <div class="wxh"><span>יום</span><span>לילה עד יום, ‎-6° עד 8°</span><span>משקעים</span></div><div id="wxRows"></div>
+    <div class="scale"><span>‎-6°</span><span>0°</span><span>8°</span></div>
+  </section>
+
+  <section class="s wrap" id="food">
+    <h2>בשר, אסייתי, איטלקי. פחות ים</h2>
+    <p class="lead">הוצאתי מהתוכנית מקומות שהמנה המרכזית בהם היא דגים או פירות ים. בתפריטי טעימות כותבים בהזמנה "no seafood, please" ומבקשים התאמה.</p>
+    <div class="cols" id="foodCols"></div>
+  </section>
+
+  <section class="s wrap" id="markets">
+    <h2>השווקים, לפי מה שמקומיים ממליצים</h2>
+    <p class="lead">את הפונץ' מגישים בכוס עם פיקדון של 2–5 €, לפי השוק. מחזירים ומקבלים את הכסף, או שומרים כמזכרת, כי לכל שוק כוס משלו. Kinderpunsch הוא בלי אלכוהול. כדאי לטעום ערמונים, לנגוש ו-Käsespätzle. בדוכני האוכל משלמים בעיקר במזומן. המספר בתחילת העמודה השנייה הוא הציון מתוך 10 שנתנה תושבת וינה בפורום של Rick Steves בעונת 2025. ההמלצה שקיבלתם חלוקה עליה בשני שווקים: Karlsplatz לדעתה "קצת משעמם", והפראטר "חמוד ממש". שניהם על המסלול, אז עוברים בהם ומחליטים במקום. על Stephansplatz שתיהן מסכימות: לדלג. לא נכנסו Türkenschanzpark והשווקים השכונתיים ב-Favoriten, ‏Meidling ו-Floridsdorf: הם רחוקים, ואין בהם משהו שאין במרכז.</p>
+    <div class="scroll"><table class="stack" id="mkTable"><thead><tr><th>שוק</th><th>למה</th><th>מתי אצלכם</th><th>שעות</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="s wrap" id="shop">
+    <h2>Mariahilfer Straße, 14 דקות מהמלון</h2>
+    <p class="lead">רחוב של 1.8 ק"מ עם Primark, ‏H&amp;M, ‏Zara, ‏Mango ו-Peek &amp; Cloppenburg, שני קניונים (Gerngross ו-Generali Center), ובתי מרקחת-פארם (dm, ‏Bipa, ‏Müller) עם מתנות זולות. קונים ביום חמישי אחר הצהריים, והשקיות עולות לחדר לפני הערב.</p>
+    <div class="cols">
+      <div class="box"><h3>מתי</h3><ul><li>ה' 17.12 אחה"צ: סיבוב הקניות העיקרי, בדרך מהאופרה למלון.</li><li>ש' 19.12: לא לקנות, זה שיא העומס.</li><li>א' 20.12: החנויות סגורות. שוק העיצוב X-MAK פתוח 13:00–20:00, והסופרמרקטים ב-Westbahnhof פתוחים.</li></ul></div>
+      <div class="box"><h3>מתנות</h3><ul><li>Manner, ‏Mozartkugeln וקפה Meinl. קונים ב-Billa, ‏Spar או Hofer, לא בחנויות מזכרות.</li><li>Sachertorte בקופסת עץ, שמן גרעיני דלעת ויין Grüner Veltliner (במזוודה הגדולה).</li><li>כוסות פונץ' וקישוטים בעבודת יד מספיטלברג.</li><li>שוקולד Lindt Dubai Style: לא כדאי לחכות לשדה. שם הטבלה עולה 13.99 € במבצע, והמחיר המומלץ 9.99 € (ב-Gurkerl, סופר אונליין). אם רואים אותו בסופר בעיר, קונים שם.</li><li>Ototo, ‏7 דק' מהמלון: יותר מ-300 מוצרים של מותגים עצמאיים. ב'–ו' 8:00–19:00, ש' 9:00–18:00.</li><li>שמן זית Yiayia &amp; Friends באריזות חג, בין 35 ל-70 €. נמכר ב-Steffl ברחוב Kärntner, ‏5 דק' מהאופרה. ב'–ו' 10:00–20:00, ש' 10:00–18:00.</li></ul></div>
+      <div class="box"><h3>החזר מע"מ</h3><ul><li>מעל 75 € בחשבונית אחת בחנות אחת. מבקשים טופס Tax Free ומציגים דרכון.</li><li>בשדה מאשרים דיגיטלית לפני הצ'ק-אין. בפועל חוזרים בערך 10%–14% (הערכה שלי).</li><li>יוצאים עם 15 ק"ג במזוודה, ונשארים כ-8 ק"ג לכל אחד לקניות.</li></ul></div>
+    </div>
+    <p class="lead" style="margin-top:16px">Lugner City (11 דק' ברגל) הוא קניון פשוט וזול יותר. לאאוטלט Parndorf לא הייתי הולך: זה חצי יום, והוא שווה רק אם יש רשימת מותגים.</p>
+  </section>
+
+  <section class="s wrap" id="photos">
+    <h2>עשר תמונות זוגיות</h2>
+    <ol class="ph">
+      <li>Graben ו-Kohlmarkt עם הנברשות, אחרי 16:15 (יום 3)</li>
+      <li>Rathausplatz המואר, מהמשטח (יום 2)</li>
+      <li>אולם הספרייה Prunksaal (יום 3)</li>
+      <li>בית הקפה מתחת לכיפה ב-KHM (יום 2)</li>
+      <li>הבלוודר משתקף בבריכה בשקיעה (יום 5)</li>
+      <li>Karlskirche עם הבריכה (יום 5)</li>
+      <li>התצפית מה-Gloriette, אם יבש (יום 4)</li>
+      <li>קרון ב-Riesenrad בשקיעה (יום 6)</li>
+      <li>החזית של Hundertwasserhaus (יום 6)</li>
+      <li>התא ב-Café Sperl, סצנה מ"לפני הזריחה" (יום 2)</li>
+    </ol>
+  </section>
+
+  <section class="s wrap" id="apps">
+    <h2>שש אפליקציות מספיקות</h2>
+    <div class="cols">
+      <div class="box"><h3>WienMobil</h3><p>כרטיס 7 Tage WIEN דיגיטלי: 25.20 € לאדם (89 ₪), כל התחבורה בעיר לשבעה ימים מהתאריך שבוחרים. כרטיס אישי, כל אחד קונה באפליקציה שלו. בלי השדה.</p></div>
+      <div class="box"><h3>Google Maps</h3><p>להוריד מפה של וינה לשימוש אופליין. כל המקומות בעמוד מוכנים בקובץ vienna-places.csv שנשלח בצ'אט. במחשב פותחים את Google My Maps, יוצרים מפה חדשה, לוחצים Import, ובוחרים את העמודה Location למיקום ואת Name לכותרת. המפה מופיעה אחר כך באפליקציה ברשימות השמורות, תחת Maps, ואפשר לשתף אותה ביניכם.</p></div>
+      <div class="box"><h3>Uber או Bolt</h3><p>לשדה ובחזרה (בערך 36–60 €) ולשעות הלילה. את המונית של יום שני בבוקר מזמינים מראש.</p></div>
+      <div class="box"><h3>Yr</h3><p>התחזית של המכון הנורווגי. לבדוק ב-11.12 ולהחליף ימים לפי החלופות לגשם.</p></div>
+      <div class="box"><h3>Too Good To Go</h3><p>שקיות סוף יום ממאפיות. ארוחת בוקר זולה למחרת.</p></div>
+      <div class="box"><h3>Google Translate</h3><p>מצלמה לתפריטים בגרמנית. לא צריך Vienna Pass: בקצב הזה הוא לא משתלם.</p></div>
+    </div>
+  </section>
+
+  <section class="s wrap" id="pack">
+    <h2>מה לארוז</h2>
+    <p class="lead">לחום של 0° עד 4° ביום וקצת מתחת לאפס בלילה, הרבה הליכה על אבני מרצפת וחימום חזק בפנים. בשכבות.</p>
+    <div class="cols" id="packCols"></div>
+  </section>
+
+  <section class="s wrap" id="entry">
+    <h2>מה קורה בכניסה לאירופה</h2>
+    <div class="cols">
+      <div class="box"><h3>EES במקום חותמת</h3><p>אוסטריה בשנגן. מאז 10.4.2026 האיחוד מפעיל מערכת כניסה ויציאה ממוחשבת במקום החותמת בדרכון. בפעם הראשונה שאתם נכנסים מאז, סורקים את הדרכון, מצלמים את הפנים ולוקחים טביעות אצבע. בשדות היו תורים ארוכים. לא צריך לעשות כלום מראש, רק לא לתכנן משהו צמוד לנחיתה ולהיות מוכנים לעד שעה בביקורת.</p></div>
+      <div class="box"><h3>ETIAS לא צריך</h3><p>מערכת האישור המוקדם עוד לא פועלת, והאיחוד הודיע שיפרסם את מועד ההפעלה חודשים מראש. הדרכון צריך להיות בתוקף לפחות 3 חודשים אחרי 21.12.</p></div>
+      <div class="box"><h3>כבודה באוסטריאן</h3><p>לפי הכללים של קבוצת לופטהנזה: טרולי עד 8 ק"ג (55×40×23), ופריט אישי עד 40×30×10 ס"מ. תיק גב רגיל עלול להיות עבה מדי. זה מהזיכרון שלי, לבדוק בהזמנה.</p></div>
+    </div>
+  </section>
+
+  <section class="s wrap" id="map">
+    <h2>המפה</h2>
+    <p class="lead">כל המקומות על מפה אחת, בצבע לפי עדיפות: לוגיסטיקה, חובה, שווה אם קרובים וגיבוי. לחיצה על פין מציגה את היום והתמצית.</p>
+    <p class="legend"><span style="--c:#d7263d">חובה</span><span style="--c:#f08a24">שווה אם קרובים</span><span style="--c:#3a86ff">גיבוי</span><span style="--c:#6b7280">לוגיסטיקה</span></p>
+    <div id="lmap" class="gmap" role="region" aria-label="מפת המקומות בווינה"></div>
+  </section>
+
+  <section class="s wrap src" id="sources">
+    <h2>מקורות</h2>
+    <p>תחזית: Open-Meteo Ensemble (ECMWF IFS, GFS) ו-MET Norway, נמשכו ב-5.12.2026. שער: הבנק המרכזי האירופי, 4.12.2026 (1 € = 3.55 ₪). מרחקים: OpenStreetMap.</p>
+    <p><a href="https://www.wien.info/de/weihnachtsmarkt">שווקים, wien.info</a> · <a href="https://www.wko.at/wien/news/wiener-weihnachtsmaerkte-oeffnen-wien-stimmt-sich-auf-weihnac">WKO</a> · <a href="https://www.wien.info/de/aktuell/veranstaltungen/eistraum-am-christkindlmarkt-1001422">Eistraum</a> · <a href="https://wiener-staatsoper.at/en/about-us/guided-tours/">סיורים באופרה</a> · <a href="https://guide.michelin.com/at/en/article/michelin-guide-ceremony/all-starred-restaurants---michelin-guide-austria-2026">מישלן 2026</a> · <a href="https://www.wien.info/de/lifestyle-szene/luxurioeses-wien/luxusrestaurants-351368">Addiert, wien.info</a> · <a href="https://www.ritzcarlton.com/de/hotels/europe/vienna/dining">Dstrikt</a> · <a href="https://www.meinbezirk.at/wien/c-wirtschaft/diese-wiener-lokale-fuehren-die-bestenliste-2026-an_a8504048">Falstaff 2026 (Fabios)</a> · <a href="https://www.falter.at/lokalfuehrer/die-besten-asiatischen-lokale-in-wien">Falter, אסייתי</a> · <a href="https://www.wienerlinien.at/7-tage-wien">Wiener Linien</a> · <a href="https://www.wien.info/en/travel-info/to-and-around/airport-to-center/express-train-s7-345644">S7</a> · <a href="https://home-affairs.ec.europa.eu/news/entryexit-system-ees-fully-operational-2026-04-10_en">EES</a> · <a href="https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en">ETIAS</a> · <a href="https://bmf.gv.at/en/topics/customs/travellers/vat-refund.html">Tax Free</a> · <a href="https://restaurantsforkings.com/rankings/vienna/brunch/2026/">בראנץ' 2026</a> · <a href="https://www.mqw.at/de/programm/winter-im-mq/winter-im-mq-2026/">Winter im MQ</a> · <a href="https://www.mqw.at/de/programm/winter-im-mq/mq-eisstockbahn/">קרלינג ב-MQ</a> · <a href="https://primetours.at/city-blog/new-in-vienna-2026-openings/">חדש בווינה 2026</a> · <a href="https://www.1000thingsmagazine.com/de/a/2228579/kulinarik-events-wien-dezember/">1000things, אירועי אוכל בדצמבר</a> · <a href="https://www.1000thingsmagazine.com/de/a/147602/neue-restaurants-in-wien/">1000things, מסעדות חדשות</a> · <a href="https://community.ricksteves.com/travel-forum/austria/vienna-christmas-markets-2025-a-local-s-take">שווקים לפי תושבת מקומית</a> · <a href="https://www.falter.at/zeitung/20250610/der-mit-dem-wurm-drin">Falter על La Mezcaleria</a> · <a href="https://www.falter.at/lokal/764/cafe-drechsler">Falter על Drechsler</a> · <a href="https://austrianadaptation.com/blog/vienna-brunch-review-cafe-drechsler">ביקורת בראנץ' ב-Drechsler</a> · <a href="https://www.falstaff.com/en/restaurants/restaurant-addiert">Addiert ב-Falstaff</a> · <a href="https://www.falter.at/lokal/13072/addiert">Addiert ב-Falter</a> · <a href="https://www.1000thingsmagazine.com/de/a/31031/unsere-liebsten-wiener-heurigen-im-winter/">הויריגרים בחורף</a> · <a href="https://www.falter.at/lokal/928/10er-marie">10er Marie</a> · <a href="https://www.1000thingsmagazine.com/de/a/2227476/michi-mampft-das-drittl-wien/">Das Drittl</a> · <a href="https://guide.michelin.com/at/de/vienna/wien/restaurant/mochi">Mochi</a> · <a href="https://www.plachutta.at/en/restaurant/wollzeile/">Plachutta</a></p>
+    <p>ההמלצות שקיבלתם (שעות מהאתרים הרשמיים, 11.12.2026): <a href="https://meisslundschadn.at/">Meissl &amp; Schadn</a> · <a href="https://www.falstaff.com/en/restaurants/meissl-schadn-im-grand-ferdinand-wien">Falstaff</a> · <a href="https://www.naltu.at">Naltu</a> · <a href="https://feierabend.stroeck.at/en">Ströck-Feierabend</a> · <a href="https://laolao.at">Laolao</a> · <a href="https://www.birbsbagel.com/">Birbs</a> · <a href="https://chickz.at">Chickz</a> · <a href="https://iterroni.at/">I Terroni</a> · <a href="https://wolt.com/en/aut/vienna/restaurant/mamma-anna-wien">Mamma Anna</a> · <a href="https://adlerhof.wien">Adlerhof</a> · <a href="https://www.wien.info/en/ototo-1081664">Ototo</a> · <a href="https://www.oefferl.bio/filialen">Öfferl</a> · <a href="https://www.demel.com/en/pages/cafe">Demel</a> · <a href="https://www.steffl-vienna.at/en/brands/yiayia-and-friends">Steffl</a> · <a href="https://www.wintermarkt.at">Wintermarkt</a> · <a href="https://www.vienna.at/wiener-weihnachtsmarkt-nach-schnee-sperre-zurueck/11529284">Art Advent 2026</a> · <a href="https://durchblicker.at/punschpreis-vergleich">פיקדון על ספלים</a> · <a href="https://www.vol.at/this-online-supermarket-now-stocks-dubai-chocolate/9231059">Lindt</a></p>
+  </section>
+</main>
+
+<script>
+{
+const M=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
+const CAT={food:'אוכל',market:'שוק',culture:'תרבות',photo:'צילום',shop:'קניות',move:'דרך',rest:'מנוחה',fun:'חוויה',bar:'בר'};
+const WX=[[3,-1,29],[3,-1,31],[2,-2,21],[2,-3,25],[2,-3,20],[2,-2,16],[4,-3,19]];
+const DAYS=[
+{d:`ג׳`,dt:`15.12`,t:`נחיתה, וערב ראשון בספיטלברג`,k:`נויבאו. הכל ברגל מהמלון`,how:`אחרי המונית מהשדה לא צריך תחבורה בכלל. היום בלי קניות: הן עברו ליום חמישי.`,rain:`אין מה לשנות. מסלולי הקרלינג ב-MQ מקורים, ובאמצע השוק יש את Weinstüberl Horváth.`,it:[
+[`08:40`,`move`,`נחיתה ומונית למלון`,`ביקורת גבולות עם רישום EES, עד שעה. מונית, Uber או Bolt: 25–30 דק', בערך 36–60 €. משאירים מזוודות ומבקשים early check-in.`,`Vienna International Airport`],
+[`11:30`,`food`,`בראנץ' ארוך ב-Ulrich`,`10 דק' ברגל מהמלון. אין שום דבר אחריו, אז יושבים כמה שבא. מוזמן ל-11:30.`,`Ulrich St.-Ulrichs-Platz 1 Wien`],
+[`אחה"צ`,`rest`,`לחדר`,`צ'ק-אין ושנ"צ. אם אין עדיין חדר, מסתובבים בסמטאות של ספיטלברג באור יום ובחנויות הקטנות של Kirchengasse.`,``],
+[`ערב`,`market`,`ספיטלברג, Winter im MQ ו-Punschküche`,`ספיטלברג הוא השוק שתושבת וינה דירגה שני מכל השווקים, 9.5 מתוך 10: סמטאות בידרמאייר, עבודות יד, ובדוכנים פירוגי ולביבות תפוחי אדמה. כוס יין ב-Weinstüberl Horváth, יקב קטן שפתוח כל השנה באמצע השוק. משם 5 דק' לחצר של MQ (בשלישי די-ג'יי, כניסה חופשית, קרלינג מקורה למי שרוצה) ול-Punschküche, הפופ-אפ עם שלט הניאון הוורוד.`,`Weihnachtsmarkt Spittelberg Wien`],
+[`ערב`,`food`,`La Mezcaleria`,`ההמלצה שקיבלתם, 7 דק' מהשוק ו-10 מהמלון. בשלישי אפשר להגיע בלי הזמנה. לפי Falter (יוני 2025) זה "מקסיקני קצת אחר": הנאצ'וס עם בשר בירייה טובים, והטמאל עם עוף "סופר". מנות בסביבות 16 €. אם מתחשק אסייתי: BAO BAR, 3 דק' מהשוק.`,`La Mezcaleria Zitterhofergasse 8 Wien`]]},
+{d:`ד׳`,dt:`16.12`,t:`KHM, ובערב החלקה מול העירייה`,k:`הרינג. 10 דק' בטראם 49 או 46`,how:`U3 ישירות ל-Stubentor ומשם כמה דקות ברגל דרך הפארק ל-Meierei. ל-KHM ברגל דרך העיר העתיקה: 17 דק' עד Demel ב-Kohlmarkt, ועוד 10 דרך ההופבורג. אחר הצהריים ברגל דרך Volksgarten לרתהאוס, ובסוף הערב U3 הביתה.`,rain:`ההחלקה עוברת לערב אחר (המשטח פתוח כל יום עד 22:00), ובמקומה Haus der Musik, מוזיאון אינטראקטיבי שבו "מנצחים" על הפילהרמונית.`,it:[
+[`11:00`,`food`,`ארוחת בוקר ב-Meierei im Stadtpark`,`הבית הקז'ואלי של Steirereck, באותו בניין בסטאדטפארק. לפי Falstaff האיכות שם ברמה של Steirereck, ויש בראנץ' וינאי עם גולאש. ארוחת הבוקר רק עד 12:00, אז לא מאחרים.`,`Meierei im Stadtpark Wien`],
+[`בדרך`,`food`,`קייזרשמרן מהחלון של Demel`,`בדרך ל-KHM עוברים ב-Graben וב-Kohlmarkt. בחלון הטייק-אוויי של Demel לוקחים מנה אחת לשניים, 7–9 €. פתוח כל יום 10:00–19:00, בלי הזמנות. המלצה שקיבלתם.`,`Demel Kohlmarkt 14 Wien`],
+[`צהריים`,`culture`,`Kunsthistorisches Museum`,`המוזיאון האיכותי של הטיול. העיקר: ברויגל, הקונסטקאמר, ורמיר וקרווג'ו. באמצע יושבים כמה שרוצים בבית הקפה שמתחת לכיפה, אחד היפים באירופה, עם Sachertorte. ביציאה, השוק ב-Maria-Theresien-Platz.`,`Kunsthistorisches Museum Wien`],
+[`ערב`,`fun`,`Rathausplatz והחלקה על הקרח`,`ברגל דרך Volksgarten כשמחשיך (השקיעה בסביבות 16:00). מקומיים אומרים שאת השוק הזה "חייבים לראות", אבל לא לאכול בו. האורות בעצים מתחלפים בכל שעה עגולה. המשטח פתוח עד 22:00 ומשכירים מחליקיים במקום. מי שרוצה קופץ קודם למלון, 10 דק' בטראם 46.`,`Wiener Christkindlmarkt Rathausplatz`],
+[`19:45`,`food`,`איטלקי ב-Fabios`,`Tuchlauben, 15 דק' ברגל. 96 נקודות ב-Falstaff 2026, מקום 9 בעיר. חזרה ב-U3 מ-Stephansplatz.`,`Fabios Tuchlauben Wien`]]},
+{d:`ה׳`,dt:`17.12`,t:`העיר העתיקה, קניות, ו-Figlmüller`,k:`הרובע הראשון ו-Mariahilfer Straße`,how:`ברגל ל-Café Sperl, בערך 15 דק', ומשם דרך MQ וההופבורג ל-Prunksaal, עוד 15 דק'. אחרי האופרה U2 תחנה אחת ל-Museumsquartier, ומשם Mariahilfer Straße חזרה לכיוון המלון. בערב שוב U3 לעיר העתיקה.`,rain:`היום הכי עמיד לגשם: כמעט הכל בפנים, והשווקים בערב במרחק כמה דקות זה מזה.`,it:[
+[`בוקר`,`food`,`Café Sperl`,`בית קפה וינאי קלאסי מ-1880, בלי הזמנה ובלי שעה. כאן צולמה סצנת הטלפון המדומה ב"לפני הזריחה". יוצאים משם עד 12:15 בערך, כדי להספיק את Prunksaal לפני האופרה.`,`Café Sperl Gumpendorfer Straße 11 Wien`],
+[`13:00`,`culture`,`Prunksaal, ואז סיור באופרה`,`בדרך מ-Central עוצרים באולם הספרייה הלאומית: בארוק, 200 אלף כרכים, ואחד המקומות הכי מצולמים בעיר. משם 6 דק' לאופרה, לסיור של 40 דק' באנגלית שבו רואים את האולמות ואת הבמה בלי לשבת 3 שעות בהופעה. מגיעים 15 דק' לפני.`,`Wiener Staatsoper`],
+[`אחה"צ`,`shop`,`קניות ב-Mariahilfer Straße`,`סיבוב הקניות העיקרי, בדרך חזרה למלון: Primark, ‏H&M, ‏Zara, הקניונים Gerngross ו-Generali Center, ו-dm או Bipa למתנות זולות. ביום חמישי הרחוב רגוע יותר מבסוף השבוע.`,`Mariahilfer Straße Wien`],
+[`אחה"צ`,`food`,`אם רעבים: Laolao בקצה הרחוב`,`נודלס נמשכים ביד ודאמפלינגס, בערך 40 € לשניים. Mariahilfer Straße 126, ‏15 דק' מהמלון. פתוח כל יום 12:00–22:00 בלי הפסקה, בלי הזמנה. המלצה שקיבלתם, "לא חובה", והביקורות ברשת חלוקות: הוא כאן כי הוא על המסלול. חלופה קלה באמצע הרחוב: Birbs, בייגל ומאצ'ה ב-Webgasse 43, כל יום 9:00–19:00. משם משאירים שקיות בחדר ומתארגנים לערב.`,`Laolao Mariahilfer Straße 126 Wien`],
+[`ערב`,`market`,`Freyung, ‏Am Hof ואורות Graben`,`יוצאים בסביבות 19:00. תושבת מקומית נותנת לשני השווקים 8 מתוך 10, ואומרת שבדוכן הצדקה מול Palais Ferstel ב-Freyung מגישים "את הגליווין הכי טוב". משם דרך Graben והנברשות המוארות לקתדרלה. את השוק ב-Stephansplatz היא ממליצה לדלג, אבל מאחורי הקתדרלה, בחנות התה Haas & Haas, יש חצר פונץ' נסתרת.`,`Freyung Wien Palais Ferstel`],
+[`20:30`,`food`,`Figlmüller`,`השניצל, כבר מוזמן. לבדוק באיזה סניף: Wollzeile או Bäckerstraße, שניהם 3 דק' מהקתדרלה. השווקים נסגרים בין 21:00 ל-22:00, ולכן הם לפני הארוחה.`,`Figlmüller Wollzeile 5 Wien`],
+[`לילה`,`bar`,`אם עוד בא: Loos American Bar או Sanatorium`,`Loos הוא בר זעיר מ-1908 שהעיצוב שלו מוגן. Sanatorium הוא הבר החדש שכולם מדברים עליו, של צוות Apotheke מניו יורק, בפסאז' בין Dr.-Karl-Lueger-Platz ל-Postgasse. השעות שלו לא פורסמו.`,`Loos American Bar Kärntner Durchgang Wien`]]},
+{d:`ו׳`,dt:`18.12`,t:`שנברון, ובערב מישלן`,k:`שנברון. U6 ואז U4, בערך 20 דק'`,how:`מ-Naltu ברגל 15 דק', ליד המלון, ל-U6 ב-Burggasse-Stadthalle. U6 עד Längenfeldgasse ומשם U4 עד Schönbrunn. בערב מונית מהמלון, לפי הערכה שלי 15 דק'.`,rain:`במקום ה-Gloriette: Palmenhaus (חממת ענק, חמים בפנים) או Wagenburg (הכרכרות הקיסריות). שניהם באותו מתחם.`,it:[
+[`בוקר`,`food`,`בוקר קל ב-Naltu`,`בר מיצים וברנץ' ב-Burggasse 40, ‏8 דק' מהמלון: סנדוויצ'ים, מאצ'ה ומיצים סחוטים. פתוח ג'–א' 9:00–17:00, בלי הזמנה. המלצה שקיבלתם, היא חזרה לשם פעמיים, אבל ברשת יש עליו מעט ביקורות. יוצאים עד 10:30. חלופה עם ארוחה מלאה בישיבה: Ströck-Feierabend, ‏Burggasse 52, ‏7 דק' מהמלון, פתוח כל יום מ-7:00.`,`Naltu Burggasse 40 Wien`],
+[`11:45`,`culture`,`Grand Tour בארמון שנברון`,`הבוקר קל, כי הצהריים כאן. בערך שעה, עם כרטיס לשעה מסוימת.`,`Schloss Schönbrunn`],
+[`13:00`,`food`,`צהריים ו-Strudel Show ב-Café Residenz`,`מראים איך מותחים בצק של שטרודל, ואז טועמים. יושבים שם על צהריים בנחת.`,`Café Residenz Schönbrunn`],
+[`אחה"צ`,`market`,`שוק שנברון, ו-Gloriette אם יבש`,`תושבת מקומית נותנת לו 9 מתוך 10 וממליצה על הקזה-שפצלה ועל השוקו של Lindt. מי שיש לו כוח עולה ל-Gloriette לתצפית על הארמון והעיר. אחר כך למלון להתלבש.`,`Weihnachtsmarkt Schloss Schönbrunn`],
+[`19:00`,`food`,`מישלן: Addiert`,`קוריאני, כוכב חדש ב-2026. 9 מנות סביב שולחן שף של 8–10 מקומות מול מטבח פתוח, בערך 3 שעות. 170–210 € לאדם לפני יין (המקורות חלוקים), כלומר 605–745 ₪. על גודל המנות לא מצאתי מידע, אז כבר בהזמנה אומרים שאתם בלי פירות ים ושאתם מגיעים רעבים. ואם בכל זאת נשאר מקום, Bitzinger ליד האלברטינה פתוח עד מאוחר.`,`Addiert Franz-Josefs-Kai 43 Wien`]]},
+{d:`ש׳`,dt:`19.12`,t:`נאשמרקט, קרלספלאץ, בלוודר, ובערב הויריגר`,k:`רבעים 4 ו-6. U6 ואז U4 עד Kettenbrückengasse`,how:`U6 עד Längenfeldgasse ומשם U4 עד Kettenbrückengasse, בערך 15 דק'. משם ברגל: קרלספלאץ, ‏Meissl & Schadn (9 דק') והבלוודר (עוד 19 דק'). חזרה בטראם D ו-49, ובערב מונית ל-Ottakring.`,rain:`מקצרים את הנאשמרקט ויושבים יותר ב-Drechsler ובבלוודר.`,it:[
+[`בוקר`,`food`,`Café Drechsler`,`ההמלצה השנייה שקיבלתם, והיא שווה: בית קפה ותיק בקצה הנאשמרקט, עם ארוחות בוקר כל היום, והמבקרים אוהבים את האוכל. לצפות למקום מלא ורועש, לא לבית קפה שקט. בשבת 9:00–17:00.`,`Café Drechsler Linke Wienzeile 22 Wien`],
+[`צהריים`,`market`,`נאשמרקט, ומעבר ב-Art Advent`,`שיטוט בנאשמרקט ובשוק הפשפשים של שבת, ומשם 15 דק' ברגל לשוק מול ה-Karlskirche, פתוח 12:00–20:00. כאן הדעות חלוקות: תושבת מקומית דירגה אותו ראשון, 10 מתוך 10 (אמנים מקומיים בלבד, אוכל אורגני, גליווין Schilcher), וההמלצה שקיבלתם אומרת "קצת משעמם". הוא על המסלול, אז עוברים בו חצי שעה ומחליטים. לא אוכלים כאן.`,`Art Advent Karlsplatz Wien`],
+[`13:30`,`food`,`צהריים ב-Meissl & Schadn`,`שניצל עגל, ובוחרים במה לטגן: חמאה מזוקקת, שומן חזיר או שמן. ב-Figlmüller השניצל מחזיר. 87 נקודות ב-Falstaff, ומופיע במדריך מישלן. ההמלצה שקיבלתם: "השניצל הכי טעים שאכלנו". אצלה שניצל אחד, שתי תוספות, סודה ושני קינוחים עלו 90 €, אז לשני שניצלים לצפות בערך ל-110–120 € (390–425 ₪, הערכה שלי). ב-Schubertring, ‏9 דק' ברגל מקרלספלאץ. פתוח כל יום 12:00–23:30. בגלל הויריגר בערב, הבוקר ב-Drechsler קל.`,`Meissl & Schadn Schubertring 10 Wien`],
+[`אחה"צ`,`culture`,`הבלוודר העליון, והבריכה בשקיעה`,`"הנשיקה" של קלימט. בסביבות 16:00 יוצאים לבריכה: הארמון המואר משתקף במים, ומולו השוק. הרגע הכי רומנטי בטיול. אופציונלי לפני שחוזרים למלון: בערך 15–20 דק' ברגל, דרך השוק ב-Schwarzenbergplatz, לגונדולות המחוממות על גג ה-Ritz-Carlton. בדף שלהם כתוב כרגע שהבר סגור זמנית, אז לבדוק לפני.`,`Oberes Belvedere Wien`],
+[`ערב`,`food`,`הויריגר: 10er Marie`,`הויריגר הוא טברנה של כורם, ואין דבר כזה בארץ: יין מהיקב, אוכל וינאי פשוט וכבד, תנור קרמיקה. 10er Marie הוא הוותיק בווינה, מ-1740. פתוח ג'–ש' 15:00–23:00 ונסגר לחורף מ-20.12, אז שבת היא ההזדמנות האחרונה. מונית מהמלון, לפי הערכה שלי 10–15 דק'. להתקשר ולשמור שולחן.`,`10er Marie Ottakringer Straße 224 Wien`]]},
+{d:`א׳`,dt:`20.12`,t:`הונדרטוואסר, גלגל הענק וארוחת פרידה`,k:`רבעים 2 ו-3. החנויות סגורות`,how:`U3 עד Stephansplatz ומשם U1 תחנה אחת ל-Schwedenplatz. חזרה מ-Praterstern ב-U1 ו-U3. בערב U3 ישירות ל-Stubentor.`,rain:`Therme Wien במקום הפראטר: מעיינות חמים עם בריכות בחוץ, ישירות ב-U1, בערך 25 דק'.`,it:[
+[`11:30`,`food`,`בראנץ' ב-Motto am Fluss`,`על תעלת הדנובה. לפי דירוג 2026 הבראנץ' הכי טוב בעיר. ראשון הוא היום הכי עמוס לבראנץ', אז מזמינים.`,`Motto am Fluss Wien`],
+[`צהריים`,`culture`,`Hundertwasserhaus ו-Kunst Haus Wien`,`הבית הצבעוני והמוזיאון של הונדרטוואסר. 20 דק' ברגל לאורך התעלה, או טראם 1.`,`Hundertwasserhaus Wien`],
+[`אחה"צ`,`fun`,`גלגל הענק בשקיעה`,`17 דק' ברגל לפראטר. עולים ל-Riesenrad מ-1897 בסביבות 15:30, לסיבוב של 15–20 דק' בשקיעה. הנשיקה מ"לפני הזריחה" צולמה באחד הקרונות. השוק שליד הגלגל הוא לא שוק כריסמס קלאסי אלא אווירת לונה פארק, עם הופעות חיות בימי ד'–א', פתוח בא' 11:00–22:00. התושבת המקומית דירגה אותו 1 וההמלצה שקיבלתם אהבה אותו, אז עוברים בו רבע שעה ומחליטים. משם למלון לארוז.`,`Wiener Riesenrad Prater`],
+[`19:30`,`food`,`ארוחת פרידה: טפלשפיץ ב-Plachutta`,`בקר מבושל במרק עם חזרת ותפוחים, המנה הבשרית הכי וינאית. פתוח כל יום 11:30–23:30. מי שרוצה מתנות אחרונות יוצא חצי שעה קודם לשוק העיצוב X-MAK במוזיאון MAK, 3 דק' מהמסעדה (13:00–20:00, כניסה חופשית).`,`Plachutta Wollzeile 38 Wien`]]},
+{d:`ב׳`,dt:`21.12`,t:`טיסה הביתה`,k:`המראה 10:20`,how:`מונית מוזמנת מראש, 25–30 דק'.`,rain:``,it:[
+[`06:30`,`move`,`השכמה`,`המזוודות נסגרו אתמול.`,``],
+[`07:00`,`move`,`מונית לשדה`,`להזמין מראש, אפשר דרך הקבלה.`,``],
+[`07:30`,`shop`,`החזר מע"מ ואז צ'ק-אין`,`אם הקניות במזוודה הגדולה, מאשרים לפני הצ'ק-אין. בטיסות לישראל יש גם בדיקה ביטחונית נוספת.`,`Vienna International Airport`],
+[`10:20`,`move`,`המראה`,``,``]]}
+];
+const BOOK=[
+`חובה, כבר הוזמן: Ulrich (ג' 11:30), Figlmüller (ה' 20:30, לבדוק סניף), Addiert (ו' 19:00, בלי פירות ים).`,
+`חובה: <a href="https://tickets.wiener-staatsoper.at/webshop/webticket/shop?language=en&page=timeslot" target="_blank" rel="noopener">סיור באופרה</a>, ה' 17.12 ב-13:00 (18 €, להגיע 15 דק' לפני).`,
+`חובה: <a href="https://fabios.at/reservierung/" target="_blank" rel="noopener">Fabios</a>, ד' 16.12 ב-19:45.`,
+`חובה: <a href="https://www.imperialtickets.com/schloss-schoenbrunn/grand-tour-schloss-schoenbrunn/45" target="_blank" rel="noopener">Grand Tour בשנברון</a>, ו' 18.12 ב-11:45 (42 €).`,
+`חובה: <a href="https://mottoamfluss.at/reservierung/" target="_blank" rel="noopener">Motto am Fluss</a>, א' 20.12 ב-11:30.`,
+`חובה: <a href="https://www.steirereck.at/en/meierei" target="_blank" rel="noopener">Meierei</a>, ד' 16.12 ב-11:00 (או <span dir="ltr">+43 1 713 31 68</span>).`,
+`מומלץ: 10er Marie, ש' 19.12 בערב. טלפון <span dir="ltr">+43 1 489 46 47</span> או heuriger@10ermarie.at.`,
+`מומלץ: <a href="https://www.plachutta.at/en/restaurant/wollzeile/" target="_blank" rel="noopener">Plachutta</a>, א' 20.12 ב-19:30.`,
+`מומלץ: <a href="https://meisslundschadn.at/" target="_blank" rel="noopener">Meissl & Schadn</a>, ש' 19.12 ב-13:30 (או <span dir="ltr">+43 1 90 212</span>).`,
+`לא צריך להזמין: Café Sperl (ה'), Café Drechsler (ש'), ו-Naltu (ו').`,
+`מונית לשדה לב' 21.12 ב-07:00: באפליקציה של Taxi 31300 (מחיר קבוע 37 €) או Taxi 40100 (42 €), יום לפני.`,
+`7 Tage WIEN ב-WienMobil, לכל אחד, החל מ-15.12.`,
+`ביום עצמו, בטלפון: כרטיסים ל-KHM, לבלוודר, ל-Prunksaal, לגלגל הענק ול-Kunst Haus Wien.`];
+const FOOD=[
+[`ההמלצות שקיבלתם`,[[`La Mezcaleria`,`שווה, לא הייפ, אבל גם לא חובה. ב-Falter מסומנת כהמלצת המערכת: "מקסיקני קצת אחר", הטמאל "סופר", ולא מקום מעוצב. מנות בסביבות 16 €. יום 1`,`La Mezcaleria Zitterhofergasse 8 Wien`],[`Café Drechsler`,`שווה לבראנץ'. ארוחות בוקר כל היום, מלא ורועש. ב-2018 Falter כתב שהוא "כבר לא מה שהיה, אבל בכלל לא רע". יום 5`,`Café Drechsler Linke Wienzeile 22 Wien`]]],
+[`מישלן`,[[`Addiert`,`כוכב, קוריאני, 9 מנות סביב שולחן השף, 170–210 €. יום 4 (מוזמן)`,`Addiert Franz-Josefs-Kai 43 Wien`],[`Steirereck`,`3 כוכבים. אין מקום בתאריכים שלכם`,`Steirereck im Stadtpark Wien`],[`Meierei im Stadtpark`,`הבית הקז'ואלי של Steirereck באותו בניין: ארוחת בוקר עד 12:00 וגולאש. סגור בא'. יום 2`,`Meierei im Stadtpark Wien`]]],
+[`בשר ומקומי`,[[`Figlmüller`,`שניצל, יום 3 (מוזמן)`,`Figlmüller Wollzeile 5 Wien`],[`Meissl & Schadn`,`המלצה שקיבלתם. שניצל עגל, בוחרים במה לטגן. 87 ב-Falstaff. יום 5 בצהריים, כל יום 12:00–23:30`,`Meissl & Schadn Schubertring 10 Wien`],[`10er Marie`,`הויריגר מ-1740, יום 5`,`10er Marie Ottakringer Straße 224 Wien`],[`Plachutta`,`טפלשפיץ, יום 6`,`Plachutta Wollzeile 38 Wien`],[`Dstrikt Steakhouse`,`סטייק ב-Ritz-Carlton, בערך 100–120 € לאדם. ירד מהתוכנית, נשאר כחלופה`,`Dstrikt Steakhouse Ritz-Carlton Wien`],[`Bitzinger`,`נקניקיות ליד האלברטינה. לבקש Käsekrainer`,`Bitzinger Würstelstand Albertina Wien`]]],
+[`אסייתי`,[[`Mochi`,`יפני עם נגיעות מודרניות, Bib Gourmand, מלא כמעט כל ערב מאז 2012. Praterstraße, סגור בא'`,`Mochi Praterstraße 15 Wien`],[`BAO BAR`,`באו, ליד ספיטלברג`,`BAO BAR Zollergasse 2 Wien`],[`Ostwind`,`סצ'ואן, נויבאו`,`Ostwind Lindengasse 24 Wien`],[`Jin's Ramen`,`ראמן, 10 דק' מהמלון`,`Jin's Ramen Zieglergasse 13 Wien`],[`All Reis Bangkok Street Food`,`לפי Falter כנראה התאילנדי הכי טוב בעיר. ליד Westbahnhof`,`All Reis Bangkok Street Food Schweglerstraße 12 Wien`],[`Laolao`,`המלצה שקיבלתם, "לא חובה". נודלס בעבודת יד, 15 דק' מהמלון. כל יום 12:00–22:00. יום 3, אופציונלי`,`Laolao Mariahilfer Straße 126 Wien`],[`Chickz`,`המלצה שקיבלתם. עוף מטוגן בסגנון נאשוויל, באפלו וקוריאני, נפתח בספטמבר 2026. 3 דק' מ-Café Sperl. ב'–ד' 11:30–22:30, ה'–א' 11:30–23:00`,`Chickz Gumpendorfer Straße 24 Wien`]]],
+[`איטלקי`,[[`Fabios`,`איטלקי מוקפד, יום 2`,`Fabios Tuchlauben Wien`],[`Bar Campari`,`פסטה טרייה ופנצרוטי. ברשימת האיטלקים של Falstaff`,`Bar Campari Annagasse Wien`],[`L'Adoro`,`פופ-אפ אפריטיבו עד 31.12, אפרול חם. 10 דק' מהמלון`,`L'Adoro Lerchenfelder Straße 34 Wien`],[`Da Ferdinando`,`מקום 1 בדירוג הפיצריות של Falstaff, ליד שנברון`,`Pizzeria Da Ferdinando Wien Hietzing`],[`I Terroni`,`המלצה שקיבלתם: פיצה, פסטה, יין, בירה וטירמיסו ב-50 €. 5 דק' מהמלון. ב'–ו' 17:00–23:00, ש'–א' 12:00–23:00, אז זו גם חלופה קרובה ל-Plachutta בערב האריזה`,`I Terroni Westbahnstraße 23 Wien`],[`Mamma Anna`,`המלצה שקיבלתם: פיצה נפוליטנית וטירמיסו, 3 דק' מהמלון. סגור בא'. בערב מ-17:30, אבל המקורות חלוקים לגבי ד', אז מתקשרים לפני`,`Mamma Anna Schottenfeldgasse 97 Wien`]]],
+[`חדש וטרנדי`,[[`Das Drittl`,`קלאסיקות וינאיות בגרסה חדשה, אהוב בטיקטוק. ב-1000things קראו לתפריט השף של 7 מנות ב-67 € "תמורה חזקה". הכתובת השתנתה, לבדוק לפני`,`Das Drittl Florianigasse 45 Wien`],[`Sanatorium`,`בר הקוקטיילים של 2026. יום 3`,`Sanatorium Bar Wien Postgasse`],[`Loos American Bar`,`בר זעיר מ-1908. יום 3`,`Loos American Bar Kärntner Durchgang Wien`],[`Kleinod`,`בר קוקטיילים ברשימת Top 500 Bars`,`Kleinod Bar Wien`],[`Punschküche`,`פופ-אפ פונץ', עד 23.12. יום 1`,`Punschküche Siebensterngasse 12 Wien`],[`Atmosphere Rooftop`,`גונדולות מחוממות על גג ה-Ritz-Carlton. יום 5, אופציונלי`,`Atmosphere Rooftop Bar Ritz-Carlton Wien`],[`Golden Frites`,`צ'יפס בסגנון אמסטרדם ב-Neubaugasse, ליד המלון. אהוב בטיקטוק`,`Golden Frites Neubaugasse Wien`],[`TurboTaube`,`פופ-אפ של Taubenkobel ב-Astoria Garage, 10 דק' מהמלון. 5 מנות 220 €, עד 22.12`,`Astoria Garage Trautsongasse Wien`],[`Klimt Villa Adventzauber`,`רק ב-13.12 וב-20.12, 12:00–19:00, 12 € כולל משקה`,`Klimt Villa Feldmühlgasse 11 Wien`]]],
+[`בתי קפה ובראנץ'`,[[`Café Sperl`,`יום 3, בלי הזמנה`,`Café Sperl Gumpendorfer Straße 11 Wien`],[`Café Central`,`הכי מפורסם, אבל שווה רק עם הזמנה. בלי הזמנה תור של 20–60 דק' ברחוב`,`Café Central Herrengasse 14 Wien`],[`Demel מול Sacher`,`לטעום Sachertorte בשניהם ולהחליט. ב-Demel יש גם קייזרשמרן בחלון הטייק-אוויי, 7–9 €, כל יום 10:00–19:00. יום 2`,`Demel Kohlmarkt 14 Wien`],[`Vollpension`,`סבתות אופות. ליד הנאשמרקט, חלופה ל-Drechsler`,`Vollpension Schleifmühlgasse 16 Wien`],[`Ulrich ו-Motto am Fluss`,`בראנץ', ימים 1 ו-6`,`Motto am Fluss Wien`],[`Naltu`,`המלצה שקיבלתם, "בית הקפה הכי טוב בווינה". מיצים, סנדוויצ'ים ומאצ'ה, 8 דק' מהמלון. ג'–א' 9:00–17:00. יום 4`,`Naltu Burggasse 40 Wien`],[`Ströck-Feierabend`,`המלצה שקיבלתם, הסניף ברובע 7, ‏7 דק' מהמלון. ארוחת בוקר מלאה, בערך 35 € לשניים. כל יום 7:00–18:30. חלופה ליום 4`,`Ströck Feierabend Burggasse 52 Wien`],[`Birbs`,`המלצה שקיבלתם. בייגל ומאצ'ה ב-Webgasse 43, רחוב מאחורי Mariahilfer. כל יום 9:00–19:00. חלופה לצהריים ביום 3`,`Birbs Bagel Webgasse 43 Wien`],[`Ototo`,`המלצה שקיבלתם. קפה וחנות של יותר מ-300 מוצרים ממותגים עצמאיים, טובה למתנות. 7 דק' מהמלון. ב'–ו' 8:00–19:00, ש' 9:00–18:00, סגור בא'`,`Ototo Zieglergasse 38 Wien`],[`Adlerhof`,`המלצה שקיבלתם. בית קפה גדול, 8 דק' מהמלון ו-5 מ-Ulrich. פתוח כל יום 8:00–24:00, טוב לקינוח בערב`,`Adlerhof Burggasse 51 Wien`],[`Öfferl`,`המלצה שקיבלתם. מאפייה אורגנית, פתוחה כל יום מ-7:00. שני סניפים על מסלול הקניות, ב-Mariahilfer Straße 9 וב-61, פתוחים עד 20:00. סניף שלישי ליד Figlmüller ו-Plachutta, ב-Wollzeile 31, פתוח עד 19:00`,`Öfferl Mariahilfer Straße 9 Wien`]]]];
+const MK=[
+[`Winter im MQ`,`די-ג'יי, פונץ' וקרלינג מקורה. לא שוק רשמי`,`יום 1`,`עד 23.12. בחול 16:00–23:00, בסופ"ש 14:00–23:00. חינם`,`MuseumsQuartier Wien`],
+[`Spittelberg`,`9.5 מתוך 10. עבודות יד, פירוגי ולביבות, יין ב-Horváth`,`יום 1`,`עד 23.12. בחול מ-15:00, בסופ"ש מ-12:00, עד 22:00`,`Weihnachtsmarkt Spittelberg Wien`],
+[`Rathausplatz`,`6. "חייבים לראות", אבל לא לאכול שם. החלקה`,`יום 2`,`13.11–26.12, 10:00–22:00`,`Wiener Christkindlmarkt Rathausplatz`],
+[`Maria-Theresien-Platz`,`בין המוזיאונים`,`יום 2, ביציאה מ-KHM`,`עד 26.12`,`Weihnachtsdorf Maria-Theresien-Platz Wien`],
+[`Freyung ו-Am Hof`,`8 ו-8. הגליווין בדוכן הצדקה מול Palais Ferstel`,`יום 3, לפני Figlmüller`,`Am Hof עד 23.12, בחמישי עד 21:00 או 22:00 (המקורות חלוקים)`,`Freyung Wien Palais Ferstel`],
+[`Stephansplatz`,`3, "לדלג". במקום זה: חצר הפונץ' של Haas & Haas`,`יום 3, רק עוברים`,`11:00–21:00`,`Haas & Haas Stephansplatz 4 Wien`],
+[`Schönbrunn`,`9. קזה-שפצלה ושוקו של Lindt`,`יום 4`,`מ-6.11, עד 21:00`,`Weihnachtsmarkt Schloss Schönbrunn`],
+[`Karlsplatz Art Advent`,`10, המועדף עליה. אמנים מקומיים בלבד, גליווין Schilcher. ההמלצה שקיבלתם: "קצת משעמם"`,`יום 5, בדרך`,`עד 23.12, 12:00–20:00`,`Art Advent Karlsplatz Wien`],
+[`Belvedere`,`הארמון והבריכה`,`יום 5`,`20.11–31.12`,`Weihnachtsmarkt Schloss Belvedere Wien`],
+[`Schwarzenbergplatz`,`בדרך לגונדולות ב-Ritz-Carlton`,`יום 5, אם הולכים לגונדולה`,`עד 26.12, עד 21:00`,`Weihnachtszauber Schwarzenbergplatz Wien`],
+[`Altes AKH`,`8. "סוד מקומי" לאוכל, וקרלינג. לא נכנס לתוכנית`,`חלופה`,`לא בדקתי לשנה הזו`,`Weihnachtsdorf Altes AKH Wien`],
+[`Prater, Riesenradplatz`,`1, "לא שווה". ההמלצה שקיבלתם: "חמוד ממש". אווירת לונה פארק והופעות חיות ד'–א'`,`יום 6, רבע שעה`,`20.11–6.1. בחול 12:00–22:00, בסופ"ש 11:00–22:00`,`Wiener Riesenrad Prater`]];
+const PACK=[
+['בגדים, לכל אחד',['מעיל חם ועמיד למים עם קפוצ\'ון','נעליים עמידות למים עם סוליה שלא מחליקה, כבר רכות על הרגל','זוג סניקרס נוח','שכבה תרמית (חולצה ומכנס) × 2','סוודרים או פליז × 3','חולצות ארוכות × 4','מכנסיים × 3, אחד עבה','גרבי צמר × 7','כובע צמר, צעיף, כפפות למסך מגע','זוג כפפות נוסף להחלקה','בגד יפה לסטייק ולמישלן','בגד ים וכפכפים (לתרמה)']],
+['אביזרים',['מטרייה קטנה וחזקה','תיק צד עם רוכסן, יש כייסים בשווקים','מטען נייד, הקור מרוקן סוללות','מתאם לשקע: באוסטריה C/F, ‏230V. תקע ישראלי עם 3 פינים צריך מתאם','שפתון לחות, קרם ידיים וקרם פנים','מחממי ידיים','שקית בד ותיק נפתח לקניות','משקל מזוודות','זיפלוק ונייר בועות לבקבוקים','תרופות קבועות ותרופות להצטננות','מתקן לטלפון לתמונות זוגיות']],
+['מסמכים וכסף',['דרכונים בתוקף 3 חודשים אחרי 21.12','ביטוח נסיעות עם כיסוי רפואי','כרטיס אשראי בלי עמלת המרה. במסוף משלמים ביורו, לא בשקלים','100–150 € במזומן בשטרות קטנים','כל הכרטיסים בארנק הדיגיטלי']]];
+let store={};try{store=JSON.parse(localStorage.getItem('vienna26')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('vienna26',JSON.stringify(store))}catch(e){}};
+const chk=(id,txt)=>`<li><label><input type="checkbox" id="${id}" ${store[id]?'checked':''}><span>${txt}</span></label></li>`;
+const doorsEl=document.getElementById('doors'),planEl=document.getElementById('plan');
+doorsEl.innerHTML=DAYS.map((x,i)=>`<button class="door" data-i="${i}" aria-pressed="false"><small>${x.d}</small><b>${x.dt.split('.')[0]}</b><div class="t" dir="ltr">${WX[i][0]}° | ${WX[i][1]}°</div><div class="r">משקעים ${WX[i][2]}%</div></button>`).join('');
+const show=i=>{
+  const x=DAYS[i];
+  doorsEl.querySelectorAll('.door').forEach((b,j)=>b.setAttribute('aria-pressed',j===i?'true':'false'));
+  planEl.innerHTML=`<div class="dhead"><div><div class="k">יום ${i+1}, ${x.d} ${x.dt}. ${x.k}</div><h2>${x.t}</h2></div><div class="wx"><strong dir="ltr">${WX[i][0]}° | ${WX[i][1]}°</strong>סיכוי למשקעים ${WX[i][2]}%</div></div>
+  <p class="how">${x.how}</p>
+  <ol class="list">${x.it.map(r=>`<li class="it${r[1]==='rest'?' rest':''}"><time${/^\d/.test(r[0])?'':' class="loose"'}>${r[0]}</time><div><h3>${r[2]} <span class="chip c-${r[1]}">${CAT[r[1]]}</span></h3>${r[3]?`<p>${r[3]}</p>`:''}${r[4]&&r[4].trim()?`<a class="map" href="${M(r[4])}" target="_blank" rel="noopener">מפה</a>`:''}</div></li>`).join('')}</ol>
+  ${x.rain?`<div class="rain"><strong>בגשם או בקור חזק: </strong>${x.rain}</div>`:''}`;
+};
+const route=()=>{const m=/^#day-([1-7])$/.exec(location.hash);if(m)show(+m[1]-1);else if(!planEl.innerHTML)show(0)};
+doorsEl.addEventListener('click',e=>{const b=e.target.closest('.door');if(!b)return;const i=+b.dataset.i;try{history.replaceState(null,'','#day-'+(i+1))}catch(err){}show(i);b.scrollIntoView({block:'nearest',inline:'nearest'})});
+doorsEl.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;const bs=[...doorsEl.querySelectorAll('.door')];let i=bs.findIndex(b=>b.getAttribute('aria-pressed')==='true');i=Math.max(0,Math.min(6,i+(e.key==='ArrowLeft'?1:-1)));bs[i].click();bs[i].focus()});
+window.addEventListener('hashchange',route);
+document.getElementById('bookList').innerHTML=BOOK.map((t,i)=>chk('b'+i,t)).join('');
+document.getElementById('wxRows').innerHTML=DAYS.map((x,i)=>{const lo=WX[i][1],hi=WX[i][0],p=v=>((v+6)/14*100).toFixed(1);return `<div class="wxrow"><div class="d">${x.d} ${x.dt}</div><div class="track"><div class="zero" style="left:${p(0)}%"></div><div class="rng" style="left:${p(lo)}%;width:${(p(hi)-p(lo))}%"><span style="right:calc(100% + 6px)">${lo}°</span><span style="left:calc(100% + 6px)">${hi}°</span></div></div><div class="pp">${WX[i][2]}%</div></div>`}).join('');
+document.getElementById('foodCols').innerHTML=FOOD.map(([h,rows])=>`<div class="box"><h3>${h}</h3><ul>${rows.map(r=>`<li><a href="${M(r[2])}" target="_blank" rel="noopener"><strong>${r[0]}</strong></a>: ${r[1]}</li>`).join('')}</ul></div>`).join('');
+document.querySelector('#mkTable tbody').innerHTML=MK.map(r=>`<tr><td data-l="שוק"><a href="${M(r[4])}" target="_blank" rel="noopener"><strong>${r[0]}</strong></a></td><td data-l="למה">${r[1]}</td><td data-l="מתי" class="nowrap">${r[2]}</td><td data-l="שעות">${r[3]}</td></tr>`).join('');
+document.getElementById('packCols').innerHTML=PACK.map(([h,rows],g)=>`<div class="box"><h3>${h}</h3><ul class="chk">${rows.map((t,i)=>chk('p'+g+'_'+i,t)).join('')}</ul></div>`).join('');
+document.addEventListener('change',e=>{if(e.target.matches('.chk input')){store[e.target.id]=e.target.checked;save()}});
+const sky=document.getElementById('sky');
+let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+let g='<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5e0f22" stop-opacity="0"/><stop offset="1" stop-color="#2a050d"/></linearGradient></defs><rect width="1200" height="230" fill="url(#sk)"/>';
+g+='<circle cx="1080" cy="48" r="22" fill="#fff3d6" opacity=".9"/>';
+let back='M0 230 V170';for(let x=0;x<1200;x+=40){const h=150+rnd()*30;back+=` L${x} ${h} L${x+20} ${h-14} L${x+40} ${h}`}back+=' V230 Z';
+g+=`<path d="${back}" fill="#4a0b1a"/>`;
+g+='<g fill="#2b0510"><rect x="190" y="120" width="150" height="110"/><path d="M200 120 Q265 40 330 120 Z"/><rect x="258" y="58" width="14" height="14"/><rect x="176" y="96" width="16" height="134"/><rect x="338" y="96" width="16" height="134"/><path d="M228 160 L265 132 L302 160 Z" fill="#3b0814"/></g>';
+g+='<g fill="#2b0510"><rect x="480" y="140" width="190" height="90"/><path d="M470 140 L575 96 L680 140 Z"/><path d="M548 230 V70 L560 60 L566 14 L572 60 L584 70 V230 Z"/></g>';
+g+='<g fill="#2b0510"><rect x="760" y="128" width="130" height="102"/><path d="M812 128 V62 L825 40 L838 62 V128 Z"/><path d="M764 128 V100 L772 88 L780 100 V128 Z"/><path d="M870 128 V100 L878 88 L886 100 V128 Z"/></g>';
+let w=`<g stroke="#2b0510" stroke-width="3" fill="none"><circle cx="1010" cy="118" r="62"/>`;
+let gon='';for(let a=0;a<15;a++){const t=a/15*Math.PI*2,x=1010+62*Math.cos(t),y=118+62*Math.sin(t);w+=`<line x1="1010" y1="118" x2="${x.toFixed(1)}" y2="${y.toFixed(1)}" stroke-width="1.4"/>`;gon+=`<rect x="${(x-5).toFixed(1)}" y="${(y-3).toFixed(1)}" width="10" height="8" rx="2" fill="#ffd27a" opacity="${(.55+rnd()*.45).toFixed(2)}"/>`}
+w+='<path d="M975 230 L1010 118 L1045 230" stroke-width="5"/></g>';g+=w+gon;
+let win='';for(let i=0;i<46;i++){const x=200+rnd()*720,y=150+rnd()*70;if((x>340&&x<480)||(x>670&&x<760))continue;win+=`<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="5" height="7" fill="#ffd27a" opacity="${(.35+rnd()*.5).toFixed(2)}"/>`}g+=win;
+let st='<g fill="#1f030b">';for(let x=0;x<1200;x+=70){st+=`<path d="M${x+6} 230 V206 L${x+35} 190 L${x+64} 206 V230 Z"/>`}st+='</g>';g+=st;
+let bulbs='';for(let x=0;x<=1200;x+=24){const y=184+12*Math.sin(x/1200*Math.PI*6)**2;bulbs+=`<circle cx="${x}" cy="${y.toFixed(1)}" r="2.6" fill="#ffd27a"/>`}g+=`<path d="M0 184 ${Array.from({length:51},(_,k)=>`L${k*24} ${(184+12*Math.sin(k*24/1200*Math.PI*6)**2).toFixed(1)}`).join(' ')}" stroke="#ffd27a" stroke-opacity=".35" fill="none"/>`+bulbs;
+let sn='<g class="snow" fill="#fff">';for(let i=0;i<60;i++){const d=(6+rnd()*8).toFixed(1);sn+=`<circle cx="${(rnd()*1200).toFixed(0)}" cy="${(-20-rnd()*220).toFixed(0)}" r="${(1+rnd()*1.8).toFixed(1)}" opacity="${(.4+rnd()*.5).toFixed(2)}" style="animation-duration:${d}s;animation-delay:-${(rnd()*8).toFixed(1)}s"/>`}g+=sn+'</g>';
+sky.innerHTML=g;
+route();
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" integrity="sha384-NElt3Op+9NBMCYaef5HxeJmU4Xeard/Lku8ek6hoPTvYkQPh3zLIrJP7KiRocsxO" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<script>{
+const PINS=[{"n": "נחיתה ומונית למלון", "p": 0, "d": "יום 1 (15.12)", "ty": "דרך", "s": "נחיתה 15.12 ב-08:40, המראה 21.12 ב-10:20", "a": "Vienna International Airport", "ll": [48.105, 16.5849]}, {"n": "בראנץ' ארוך ב-Ulrich", "p": 1, "d": "יום 1 (15.12)", "ty": "אוכל", "s": "⭐⭐ בראנץ' מוזמן, ג' 11:30", "a": "St.-Ulrichs-Platz 1, 1070", "ll": [48.20444, 16.35292]}, {"n": "ספיטלברג, Winter im MQ ו-Punschküche", "p": 1, "d": "יום 1 (15.12)", "ty": "שוק", "s": "⭐⭐⭐ שוק סמטאות ועבודות יד, ליד המלון", "a": "Spittelberggasse, 1070", "ll": [48.20354, 16.35515]}, {"n": "La Mezcaleria", "p": 1, "d": "יום 1 (15.12)", "ty": "אוכל", "s": "⭐⭐ מקסיקני טוב, בשלישי בלי הזמנה", "a": "Zitterhofergasse 8, 1070", "ll": [48.20509, 16.3547]}, {"n": "ארוחת בוקר ב-Meierei im Stadtpark", "p": 1, "d": "יום 2 (16.12)", "ty": "אוכל", "s": "⭐⭐⭐ בוקר של Steirereck, מוזמן 11:00", "a": "Am Heumarkt 2A, 1030", "ll": [48.20443, 16.38137]}, {"n": "קייזרשמרן מהחלון של Demel", "p": 2, "d": "יום 2 (16.12)", "ty": "אוכל", "s": "⭐⭐ קייזרשמרן מהחלון בדרך, 10:00–19:00", "a": "Kohlmarkt 14, 1010", "ll": [48.20864, 16.36719]}, {"n": "Kunsthistorisches Museum", "p": 1, "d": "יום 2 (16.12)", "ty": "תרבות", "s": "⭐⭐⭐ המוזיאון העיקרי, קפה מתחת לכיפה", "a": "Burgring 5, 1010", "ll": [48.20411, 16.36263]}, {"n": "Rathausplatz והחלקה על הקרח", "p": 1, "d": "יום 2 (16.12)", "ty": "חוויה", "s": "⭐⭐ החלקה על הקרח עד 22:00, לא לאכול", "a": "Rathausplatz 1, 1010", "ll": [48.21138, 16.3581]}, {"n": "איטלקי ב-Fabios", "p": 1, "d": "יום 2 (16.12)", "ty": "אוכל", "s": "⭐⭐⭐ איטלקי מוקפד, מוזמן 19:45", "a": "Tuchlauben 4-6, 1010", "ll": [48.21035, 16.37073]}, {"n": "Café Sperl", "p": 1, "d": "יום 3 (17.12)", "ty": "אוכל", "s": "⭐⭐⭐ בית קפה קלאסי, בלי הזמנה", "a": "Gumpendorfer Straße 11, 1060", "ll": [48.19998, 16.36129]}, {"n": "Prunksaal, ואז סיור באופרה", "p": 1, "d": "יום 3 (17.12)", "ty": "תרבות", "s": "⭐⭐⭐ Prunksaal, ואז סיור באופרה מוזמן 13:00", "a": "Opernring 2, 1010", "ll": [48.2028, 16.36868]}, {"n": "קניות ב-Mariahilfer Straße", "p": 1, "d": "יום 3 (17.12)", "ty": "קניות", "s": "⭐⭐ סיבוב הקניות העיקרי, חמישי אחה\"צ", "a": "Mariahilfer Straße 42, 1070", "ll": [48.19986, 16.35381]}, {"n": "אם רעבים: Laolao בקצה הרחוב", "p": 2, "d": "יום 3 (17.12)", "ty": "אוכל", "s": "⭐ נודלס ביד, לא חובה, 12:00–22:00", "a": "Mariahilfer Straße 126, 1070", "ll": [48.1963, 16.3406]}, {"n": "Freyung, ‏Am Hof ואורות Graben", "p": 1, "d": "יום 3 (17.12)", "ty": "שוק", "s": "⭐⭐⭐ שני שווקים ונברשות Graben, לפני Figlmüller", "a": "Freyung 2, 1010", "ll": [48.21115, 16.36576]}, {"n": "Figlmüller", "p": 1, "d": "יום 3 (17.12)", "ty": "אוכל", "s": "⭐⭐ שניצל איקוני, מוזמן 20:30, לבדוק סניף", "a": "Wollzeile 5, 1010", "ll": [48.20921, 16.37454]}, {"n": "אם עוד בא: Loos American Bar או Sanatorium", "p": 2, "d": "יום 3 (17.12)", "ty": "בר", "s": "⭐⭐ קוקטייל אחרי הארוחה, אם עוד בא", "a": "Kärntner Durchgang 10, 1010", "ll": [48.20722, 16.37124]}, {"n": "בוקר קל ב-Naltu", "p": 1, "d": "יום 4 (18.12)", "ty": "אוכל", "s": "⭐⭐ בוקר קל לפני שנברון, מ-9:00", "a": "Burggasse 40, 1070", "ll": [48.2045, 16.3504]}, {"n": "Grand Tour בארמון שנברון", "p": 1, "d": "יום 4 (18.12)", "ty": "תרבות", "s": "⭐⭐⭐ סיור בארמון, מוזמן 11:45", "a": "Schönbrunner Schloßstraße 47, 1130", "ll": [48.18482, 16.31342]}, {"n": "צהריים ו-Strudel Show ב-Café Residenz", "p": 1, "d": "יום 4 (18.12)", "ty": "אוכל", "s": "⭐⭐ צהריים ומופע שטרודל ליד הארמון", "a": "Schloss Schönbrunn Kavalierstrakt 52, 1130", "ll": [48.18482, 16.31342]}, {"n": "שוק שנברון, ו-Gloriette אם יבש", "p": 1, "d": "יום 4 (18.12)", "ty": "שוק", "s": "⭐⭐⭐ שוק מול הארמון, עמוס מאוד", "a": "Schönbrunner Schloßstraße 47, 1130", "ll": [48.18482, 16.31342]}, {"n": "מישלן: Addiert", "p": 1, "d": "יום 4 (18.12)", "ty": "אוכל", "s": "⭐⭐⭐ מישלן קוריאני, מוזמן 19:00, בלי ים", "a": "Franz-Josefs-Kai 43, 1010", "ll": [48.21483, 16.37272]}, {"n": "Café Drechsler", "p": 1, "d": "יום 5 (19.12)", "ty": "אוכל", "s": "⭐⭐ בראנץ' בקצה הנאשמרקט, בלי הזמנה", "a": "Linke Wienzeile 22, 1060", "ll": [48.19843, 16.36236]}, {"n": "נאשמרקט, ומעבר ב-Art Advent", "p": 2, "d": "יום 5 (19.12)", "ty": "שוק", "s": "⭐⭐ שוק אומנים, עוברים ומחליטים, 12:00–20:00", "a": "Karlsplatz, 1040", "ll": [48.1992, 16.36947]}, {"n": "צהריים ב-Meissl & Schadn", "p": 1, "d": "יום 5 (19.12)", "ty": "אוכל", "s": "⭐⭐⭐ שניצל עגל, להזמין לשבת 13:30", "a": "Schubertring 10-12, 1010", "ll": [48.20228, 16.37496]}, {"n": "הבלוודר העליון, והבריכה בשקיעה", "p": 1, "d": "יום 5 (19.12)", "ty": "תרבות", "s": "⭐⭐⭐ \"הנשיקה\", ובריכה בשקיעה ב-16:00", "a": "Prinz-Eugen-Straße 27, 1030", "ll": [48.19122, 16.37983]}, {"n": "הויריגר: 10er Marie", "p": 1, "d": "יום 5 (19.12)", "ty": "אוכל", "s": "⭐⭐⭐ ויריגר מ-1740, להתקשר ולשמור שולחן", "a": "Ottakringer Straße 224, 1160", "ll": [48.21413, 16.30873]}, {"n": "בראנץ' ב-Motto am Fluss", "p": 1, "d": "יום 6 (20.12)", "ty": "אוכל", "s": "⭐⭐⭐ בראנץ' על התעלה, מוזמן 11:30", "a": "Franz-Josefs-Kai 2, 1010", "ll": [48.21178, 16.37706]}, {"n": "Hundertwasserhaus ו-Kunst Haus Wien", "p": 1, "d": "יום 6 (20.12)", "ty": "תרבות", "s": "⭐⭐ בית צבעוני ומוזיאון, 20 דק' לאורך התעלה", "a": "Kegelgasse 34-38, 1030", "ll": [48.20754, 16.39399]}, {"n": "גלגל הענק בשקיעה", "p": 1, "d": "יום 6 (20.12)", "ty": "חוויה", "s": "⭐⭐⭐ גלגל ענק בשקיעה, בסביבות 15:30", "a": "Riesenradplatz 1, 1020", "ll": [48.21667, 16.39611]}, {"n": "ארוחת פרידה: טפלשפיץ ב-Plachutta", "p": 1, "d": "יום 6 (20.12)", "ty": "אוכל", "s": "⭐⭐⭐ טפלשפיץ, ארוחת פרידה 19:30", "a": "Wollzeile 38, 1010", "ll": [48.20757, 16.37867]}, {"n": "Winter im MQ", "p": 2, "d": "יום 1 (15.12)", "ty": "שוק", "s": "⭐⭐ די-ג'יי, פונץ' וקרלינג, 5 דק' מספיטלברג", "a": "Museumsplatz 1, 1070", "ll": [48.20377, 16.35756]}, {"n": "Maria-Theresien-Platz", "p": 1, "d": "יום 2 (16.12)", "ty": "שוק", "s": "⭐⭐⭐ שוק בין המוזיאונים, ביציאה מ-KHM", "a": "Maria-Theresien-Platz, 1010", "ll": [48.20451, 16.3609]}, {"n": "Stephansplatz", "p": 2, "d": "יום 3 (17.12)", "ty": "שוק", "s": "⭐ לדלג על השוק, כן לחצר Haas & Haas", "a": "Stephansplatz 4, 1010", "ll": [48.20802, 16.37397]}, {"n": "Belvedere", "p": 2, "d": "יום 5 (19.12)", "ty": "שוק", "s": "⭐⭐ השוק מול הבריכה, בשקיעה", "a": "Prinz-Eugen-Straße 27, 1030", "ll": [48.19122, 16.37983]}, {"n": "Schwarzenbergplatz", "p": 2, "d": "יום 5 (19.12)", "ty": "שוק", "s": "⭐ רק בדרך לגונדולות, אם הולכים", "a": "Schwarzenbergplatz, 1010", "ll": [48.20096, 16.37441]}, {"n": "Altes AKH", "p": 3, "d": "גמיש", "ty": "שוק", "s": "⭐⭐ סוד מקומי לאוכל וקרלינג, עד 23.12", "a": "Spitalgasse 2, 1090", "ll": [48.21603, 16.35133]}, {"n": "Steirereck", "p": 3, "d": "גמיש", "ty": "מישלן", "s": "⭐⭐⭐ 3 כוכבים, אין מקום בתאריכים", "a": "Am Heumarkt 2A, 1030", "ll": [48.20443, 16.38137]}, {"n": "Dstrikt Steakhouse", "p": 3, "d": "גמיש", "ty": "בשר ומקומי", "s": "⭐⭐ סטייק יקר, ירד מהתוכנית", "a": "Schubertring 5-7, 1010", "ll": [48.20241, 16.37624]}, {"n": "Bitzinger", "p": 3, "d": "יום 4 (18.12)", "ty": "בשר ומקומי", "s": "⭐⭐ נקניקייה ליד האלברטינה, אם רעבים אחרי Addiert", "a": "Augustinerstraße 1, 1010", "ll": [48.2047, 16.36838]}, {"n": "Mochi", "p": 2, "d": "גמיש", "ty": "אסייתי", "s": "⭐⭐⭐ יפני Bib Gourmand, כדאי להזמין, סגור בא'", "a": "Praterstraße 15, 1020", "ll": [48.21354, 16.38165]}, {"n": "BAO BAR", "p": 3, "d": "יום 1 (15.12)", "ty": "אסייתי", "s": "⭐⭐ באו ליד ספיטלברג, חלופה ל-Mezcaleria", "a": "Zollergasse 2, 1070", "ll": [48.19927, 16.35125]}, {"n": "Ostwind", "p": 2, "d": "גמיש", "ty": "אסייתי", "s": "⭐⭐ סצ'ואני ברובע של המלון", "a": "Lindengasse 24, 1070", "ll": [48.20053, 16.35159]}, {"n": "Jin's Ramen", "p": 2, "d": "גמיש", "ty": "אסייתי", "s": "⭐⭐ ראמן, 10 דק' מהמלון", "a": "Zieglergasse 13, 1070", "ll": [48.19878, 16.34502]}, {"n": "All Reis Bangkok Street Food", "p": 2, "d": "גמיש", "ty": "אסייתי", "s": "⭐⭐ התאילנדי הכי טוב לפי Falter", "a": "Schweglerstraße 12, 1150", "ll": [48.19735, 16.32901]}, {"n": "Chickz", "p": 2, "d": "גמיש", "ty": "אסייתי", "s": "⭐⭐ עוף מטוגן חדש, 3 דק' מ-Sperl", "a": "Gumpendorfer Straße 24, 1060", "ll": [48.1993, 16.35911]}, {"n": "Bar Campari", "p": 2, "d": "גמיש", "ty": "איטלקי", "s": "⭐⭐ פסטה טרייה ופנצרוטי, Falstaff ממליץ", "a": "Seitzergasse 6, 1010", "ll": [48.21053, 16.36915]}, {"n": "L'Adoro", "p": 2, "d": "גמיש", "ty": "איטלקי", "s": "⭐⭐ אפריטיבו ואפרול חם, 10 דק' מהמלון", "a": "Lerchenfelder Straße 34, 1080", "ll": [48.20646, 16.35034]}, {"n": "Da Ferdinando", "p": 2, "d": "גמיש", "ty": "איטלקי", "s": "⭐⭐⭐ הפיצה מספר 1 לפי Falstaff, ליד שנברון", "a": "Hietzinger Hauptstraße 26, 1130", "ll": [48.18657, 16.29946]}, {"n": "I Terroni", "p": 3, "d": "יום 6 (20.12)", "ty": "איטלקי", "s": "⭐⭐ פיצה ופסטה, 5 דק', פתוח גם בא'", "a": "Westbahnstraße 23, 1070", "ll": [48.20172, 16.34346]}, {"n": "Mamma Anna", "p": 3, "d": "גמיש", "ty": "איטלקי", "s": "⭐ פיצה נפוליטנית, 3 דק', סגור בא'", "a": "Schottenfeldgasse 97, 1070", "ll": [48.20691, 16.34311]}, {"n": "Das Drittl", "p": 2, "d": "גמיש", "ty": "חדש וטרנדי", "s": "⭐⭐⭐ וינאי בגרסה חדשה, 7 מנות ב-67 €", "a": "Florianigasse 45, 1080", "ll": [48.21209, 16.3467]}, {"n": "Sanatorium", "p": 2, "d": "יום 3 (17.12)", "ty": "חדש וטרנדי", "s": "⭐⭐ בר הקוקטיילים החדש, אם עוד בא", "a": "Postgasse 2, 1010", "ll": [48.20807, 16.37869]}, {"n": "Kleinod", "p": 2, "d": "גמיש", "ty": "חדש וטרנדי", "s": "⭐⭐ בר קוקטיילים, ברשימת Top 500 Bars", "a": "Singerstraße 7, 1010", "ll": [48.20763, 16.37317]}, {"n": "Punschküche", "p": 2, "d": "יום 1 (15.12)", "ty": "חדש וטרנדי", "s": "⭐⭐ פופ-אפ פונץ' ורוד, ליד ספיטלברג", "a": "Siebensterngasse 12, 1070", "ll": [48.20277, 16.35601]}, {"n": "Atmosphere Rooftop", "p": 3, "d": "יום 5 (19.12)", "ty": "חדש וטרנדי", "s": "⭐ גונדולות על הגג, לא מאושר לדצמבר", "a": "Schubertring 5-7, 1010", "ll": [48.20241, 16.37624]}, {"n": "Golden Frites", "p": 2, "d": "גמיש", "ty": "חדש וטרנדי", "s": "⭐⭐ צ'יפס מטיקטוק ב-Neubaugasse, ליד המלון", "a": "Neubaugasse 48-50, 1070", "ll": [48.20233, 16.34921]}, {"n": "TurboTaube", "p": 2, "d": "גמיש", "ty": "חדש וטרנדי", "s": "⭐⭐ פופ-אפ שף, 220 €, עד 22.12", "a": "Trautsongasse 4, 1080", "ll": [48.20778, 16.35426]}, {"n": "Klimt Villa Adventzauber", "p": 2, "d": "יום 6 (20.12)", "ty": "חדש וטרנדי", "s": "⭐ רק ב-20.12, רחוק מהמסלול", "a": "Feldmühlgasse 11, 1130", "ll": [48.18857, 16.28368]}, {"n": "Café Central", "p": 3, "d": "גמיש", "ty": "בתי קפה ובראנץ'", "s": "⭐⭐ מפורסם, רק עם הזמנה, אחרת תור", "a": "Herrengasse 14, 1010", "ll": [48.21072, 16.36512]}, {"n": "Vollpension", "p": 3, "d": "יום 5 (19.12)", "ty": "בתי קפה ובראנץ'", "s": "⭐⭐ סבתות אופות, חלופה ל-Drechsler", "a": "Schleifmühlgasse 16, 1040", "ll": [48.19757, 16.36508]}, {"n": "Ströck-Feierabend", "p": 3, "d": "יום 4 (18.12)", "ty": "בתי קפה ובראנץ'", "s": "⭐⭐ בוקר מלא, 7 דק', חלופה ל-Naltu", "a": "Burggasse 52-54, 1070", "ll": [48.20434, 16.34924]}, {"n": "Birbs", "p": 3, "d": "יום 3 (17.12)", "ty": "בתי קפה ובראנץ'", "s": "⭐⭐ בייגל ומאצ'ה, חלופה ל-Laolao", "a": "Webgasse 43, 1060", "ll": [48.1961, 16.34435]}, {"n": "Ototo", "p": 2, "d": "גמיש", "ty": "בתי קפה ובראנץ'", "s": "⭐⭐ קפה וחנות מתנות, 7 דק', סגור בא'", "a": "Zieglergasse 38, 1070", "ll": [48.20161, 16.34517]}, {"n": "Adlerhof", "p": 2, "d": "גמיש", "ty": "בתי קפה ובראנץ'", "s": "⭐⭐ קינוח בערב, פתוח עד חצות", "a": "Burggasse 51, 1070", "ll": [48.20404, 16.35077]}, {"n": "Öfferl", "p": 2, "d": "גמיש", "ty": "בתי קפה ובראנץ'", "s": "⭐⭐ מאפייה אורגנית על מסלול הקניות", "a": "Mariahilfer Straße 9, 1060", "ll": [48.20103, 16.35986]}];
+const C=['#6b7280','#d7263d','#f08a24','#3a86ff'];
+const esc=v=>String(v).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+if(window.L){
+  const m=L.map('lmap',{scrollWheelZoom:false});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}).addTo(m);
+  const seen={},b=[];
+  // stack pins that share an address side by side so each stays clickable
+  [...PINS].sort((x,y)=>y.p-x.p).forEach(p=>{const k=p.ll.join();const i=seen[k]=(seen[k]||0)+1;const ll=[p.ll[0],p.ll[1]+(i-1)*0.00025];
+    const q=encodeURIComponent(p.a+', Vienna, Austria');
+    L.circleMarker(ll,{radius:p.p==1?8:6,color:'#fff',weight:1.5,fillColor:C[p.p],fillOpacity:.95}).addTo(m)
+     .bindPopup(`<b>${esc(p.n)}</b>${esc(p.d)} · ${esc(p.ty)}<br>${esc(p.s)}<br><a href="https://www.google.com/maps/search/?api=1&query=${q}" target="_blank" rel="noopener">ניווט</a>`);
+    if(p.ll[1]<16.5)b.push(ll);});
+  m.fitBounds(b,{padding:[20,20]});
+}else document.getElementById('lmap').textContent='המפה לא נטענה.';
+}</script>
+</body>
+</html>
